@@ -1,0 +1,19 @@
+# Maven
+target/
+*.class
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.iml
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Frontend (handled by frontend/.gitignore, but added here for safety)
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
